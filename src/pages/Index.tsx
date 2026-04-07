@@ -33,7 +33,9 @@ const Index = () => {
         </ol>
 
         <a
-          href="#"
+          href="https://giftclick.org/aff_c?offer_id=789&aff_id=175229"
+          target="_blank"
+          rel="noopener noreferrer"
           className="inline-block w-full rounded-lg bg-primary px-6 py-4 text-lg font-semibold text-primary-foreground transition-opacity hover:opacity-90"
         >
           Get Started
