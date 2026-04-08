@@ -36,6 +36,9 @@ All colors MUST be HSL.
     --input: 214 20% 90%;
     --ring: 217 72% 53%;
 
+    --cta: 28 90% 52%;
+    --cta-foreground: 0 0% 100%;
+
     --radius: 0.75rem;
 
     --sidebar-background: 0 0% 98%;
