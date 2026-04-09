@@ -14,7 +14,7 @@ const testimonials = [
   { name: "Emily T.", location: "Sydney, AU", text: "Followed every step and got my $500 balance. Genuinely impressed with how smooth it was.", rating: 5 },
 ];
 
-const CTA_URL = "https://giftclick.org/aff_c?offer_id=789&aff_id=175229";
+const CTA_URL = "https://giftclick.org/aff_c?offer_id=358&aff_id=175229";
 
 const CtaButton = ({ className = "", children }: { className?: string; children: React.ReactNode }) => (
   <a
