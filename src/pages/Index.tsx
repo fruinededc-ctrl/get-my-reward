@@ -48,14 +48,13 @@ const Index = () => {
           </div>
 
           {/* Gift card image */}
-          <div className="relative mx-auto mb-10 max-w-lg">
-            <div className="absolute -inset-4 rounded-3xl bg-[radial-gradient(ellipse,hsl(var(--cta)/0.12)_0%,transparent_70%)]" />
+          <div className="relative mx-auto mb-10 max-w-md">
             <img
               src={giftCardImage}
               alt="$500 Amazon Gift Card"
               width={800}
               height={512}
-              className="relative mx-auto w-full rounded-2xl"
+              className="relative mx-auto w-full rounded-2xl shadow-[0_8px_40px_hsl(var(--cta)/0.3)]"
             />
           </div>
 
