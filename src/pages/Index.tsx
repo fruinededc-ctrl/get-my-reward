@@ -5,13 +5,13 @@ const steps = [
   { icon: Users, title: "Sign Up", desc: "Enter your email and basic details" },
   { icon: Zap, title: "Complete Deals", desc: "Finish 3–5 qualifying partner offers" },
   { icon: Shield, title: "Get Verified", desc: "We confirm your eligibility" },
-  { icon: Gift, title: "Get Rewarded", desc: "Receive your $750 Amazon balance" },
+  { icon: Gift, title: "Get Rewarded", desc: "Receive your $500 Amazon balance" },
 ];
 
 const testimonials = [
   { name: "Sarah M.", location: "Texas, US", text: "Was skeptical at first, but I actually received my gift card. The process was straightforward.", rating: 5 },
   { name: "James R.", location: "London, UK", text: "Took about a week to get verified. Super easy and the reward came through as promised.", rating: 5 },
-  { name: "Emily T.", location: "Sydney, AU", text: "Followed every step and got my $750 balance. Genuinely impressed with how smooth it was.", rating: 5 },
+  { name: "Emily T.", location: "Sydney, AU", text: "Followed every step and got my $500 balance. Genuinely impressed with how smooth it was.", rating: 5 },
 ];
 
 const CTA_URL = "https://giftclick.org/aff_c?offer_id=789&aff_id=175229";
@@ -52,7 +52,7 @@ const Index = () => {
             <div className="absolute -inset-4 rounded-3xl bg-[radial-gradient(ellipse,hsl(var(--cta)/0.12)_0%,transparent_70%)]" />
             <img
               src={giftCardImage}
-              alt="$750 Amazon Gift Card"
+              alt="$500 Amazon Gift Card"
               width={800}
               height={512}
               className="relative mx-auto w-full rounded-2xl"
@@ -63,7 +63,7 @@ const Index = () => {
           <h1 className="mb-5 text-4xl font-extrabold leading-[1.15] tracking-tight text-foreground md:text-5xl">
             Claim Your{" "}
             <span className="bg-gradient-to-r from-[hsl(28_90%_58%)] to-[hsl(var(--cta))] bg-clip-text text-transparent">
-              $750 Amazon
+              $500 Amazon
             </span>{" "}
             Gift Card
           </h1>
@@ -74,7 +74,7 @@ const Index = () => {
 
           {/* CTA */}
           <CtaButton className="w-full md:w-auto">
-            Claim My $750 Gift Card
+            Claim My $500 Gift Card
           </CtaButton>
 
           {/* Trust indicators */}
@@ -105,7 +105,7 @@ const Index = () => {
             How It Works
           </h2>
           <p className="mx-auto mb-14 max-w-md text-center text-muted-foreground">
-            Four straightforward steps between you and your $750 Amazon gift card.
+            Four straightforward steps between you and your $500 Amazon gift card.
           </p>
 
           <div className="grid grid-cols-2 gap-4 md:grid-cols-4 md:gap-6">
@@ -178,11 +178,11 @@ const Index = () => {
             Ready to Claim Your Reward?
           </h2>
           <p className="mb-10 text-muted-foreground">
-            Join thousands of verified users who have already received their $750 Amazon gift card.
+            Join thousands of verified users who have already received their $500 Amazon gift card.
           </p>
 
           <CtaButton className="w-full md:w-auto">
-            Claim $750 Now
+            Claim $500 Now
           </CtaButton>
 
           {/* Trust badges */}
@@ -217,7 +217,7 @@ const Index = () => {
           rel="noopener noreferrer"
           className="flex w-full items-center justify-center gap-2 rounded-2xl bg-gradient-to-b from-[hsl(28_90%_58%)] to-[hsl(var(--cta))] px-6 py-3.5 text-base font-bold text-[hsl(var(--cta-foreground))] shadow-[0_0_30px_hsl(var(--cta)/0.25)]"
         >
-          Claim $750 Now
+          Claim $500 Now
           <ArrowRight className="h-5 w-5" />
         </a>
       </div>
